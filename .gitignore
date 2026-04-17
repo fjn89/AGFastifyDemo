@@ -1,0 +1,11 @@
+node_modules
+dist
+coverage
+.env
+.env.*
+!.env.example
+backend/.kysely
+backend/test-results
+frontend/test-results
+*.log
+docs
